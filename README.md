@@ -6,7 +6,7 @@ So, your another hobby is a entire DE? not exactly... I will develop an entire W
 
 ## What about your other projects?
 
-NQ-Studio I decided to give a pause, for miscellaneous reasons, and NQ-Browser? I will continue, don't worry ;), technically the NQ-Browser is a part of NQ-DE, so I must develop it!
+[NQ-Studio](https://github.com/gusdev-p/NQ-Studio) I decided to give a pause, for miscellaneous reasons, and [NQ-Browser](https://github.com/gusdev-p/nq-browser)? I will continue, don't worry ;), technically the NQ-Browser is a part of NQ-DE, so I must develop it!
 
 ### Why a entire(in parts) DE?
 
