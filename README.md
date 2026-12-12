@@ -20,7 +20,3 @@ Because I was trying to found a good DE for me.
 
 
 - XFCE? looks old and my keybinds to music don't work :/
-
-## Basic structure
-
-The `main` branch you will see it more empty than my wallet. So don't wait to much files here. The parts I will develop, like WM, will be in separated branches, like the branch `nq-wm`
